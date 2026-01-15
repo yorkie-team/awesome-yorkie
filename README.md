@@ -30,6 +30,7 @@ A curated list for Yorkie Project
 ## Articles
 
 - [네이버 Yorkie TF 인턴 생존기](https://justicehui.github.io/review/2024/03/30/naver-intern-review)
+- [Operation-based CRDT 기초](https://youtu.be/N3iTCHom9_Y?si=WKYvMGe21gIM2AFS)
 
 ## Tutorial
 
