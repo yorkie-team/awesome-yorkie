@@ -32,8 +32,9 @@ A curated list for Yorkie Project
 - [네이버 Yorkie TF 인턴 생존기](https://justicehui.github.io/review/2024/03/30/naver-intern-review)
 - [Operation-based CRDT 기초](https://youtu.be/N3iTCHom9_Y?si=WKYvMGe21gIM2AFS)
 
-## Tutorial
+## Study Materials
 
+- [DeepWiki](https://deepwiki.com/yorkie-team/yorkie)
 - [Yorkie - #0. 간단히 알아보기](https://www.youtube.com/watch?v=t6ZLRuuEMV8)
 - [Yorkie - #1. 공용 카운터 만들기](https://www.youtube.com/watch?v=kGhzxbu6EBU)
 - [Yorkie - #2. 문서 편집기 만들기](https://www.youtube.com/watch?v=6LhMuuyAg_E)
