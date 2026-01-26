@@ -38,3 +38,5 @@ A curated list for Yorkie Project
 - [Yorkie - #0. 간단히 알아보기](https://www.youtube.com/watch?v=t6ZLRuuEMV8)
 - [Yorkie - #1. 공용 카운터 만들기](https://www.youtube.com/watch?v=kGhzxbu6EBU)
 - [Yorkie - #2. 문서 편집기 만들기](https://www.youtube.com/watch?v=6LhMuuyAg_E)
+- [Splay Tree 개념 설명](https://youtu.be/Fo4Yzg6lJo4)
+- [Replicated Growable Array 구현 실습](https://youtu.be/pZ5616flJWU)
